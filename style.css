@@ -1,0 +1,79 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(to right, #ffecd2, #fcb69f);
+    padding-left: 550px;
+    padding-right: 500px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+
+.container {
+    width: 500px;
+    text-align: center;
+}
+
+h1 {
+    color: rgb(19, 18, 18);
+    margin-bottom: 20px;
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.card {
+    background: rgba(88, 5, 87, 0.53);
+    padding: 25px;
+    border-radius: 30px;
+    box-shadow: 10px 10px 10px rgba(168, 28, 133, 0.166);
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+input,
+select {
+    font-family: Arial, Helvetica, sans-serif;
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: 1px solid #100707;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #26b5c2;
+    color: rgb(23, 23, 23);
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #3a8677;
+}
+button :active{
+    background: #8265eb;
+}
+
+#timer {
+    color: rgba(250, 14, 14, 0.796);
+    margin-bottom: 10px;
+}
+
+
+.optionBtn {
+    display: block;
+    width: 90%;
+    margin: 10px auto;
+    padding: 10px;
+    background: #f1f1f1;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.optionBtn:hover {
+    background: #ddd;
+}
